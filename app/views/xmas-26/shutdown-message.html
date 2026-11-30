@@ -1,0 +1,36 @@
+{% extends "layouts/main-tux-386.html" %}
+{% block head %}
+
+{{ super() }}
+
+
+
+{% endblock %}
+{% block pageTitle %}
+Xmas Shutdown
+{% endblock %}
+
+
+
+{% block content %}
+<div class="govuk-grid-row">
+
+  <div class="govuk-grid-column-two-thirds">
+    <h1 class="govuk-heading-l">
+      Service unavailable over Christmas
+    </h1>
+
+    <p class="govuk-body-l">
+      The TDR service is currently unavailable.
+ We will reopen on Monday 4 January 2027.
+    </p>
+
+  </div>
+
+  <div class="govuk-grid-column-one-third">
+    <img class="govuk-!-width-full" src="/public/images/Christmas-1903-4.jpg" alt="Christmas card: A vintage illustration of a couple and a snowman, with the caption 'To Wish you a jolly Xmas'">
+  </div>
+
+</div>
+
+{% endblock %}
