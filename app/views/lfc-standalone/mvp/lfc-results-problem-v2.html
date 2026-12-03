@@ -146,184 +146,151 @@ Check long file paths
 
 
 <div
-  id="results-table"
-  class="govuk-grid-row govuk-!-padding-top-4"
-  hidden>
+ id="results-table"
+ class="govuk-grid-row govuk-!-padding-top-4"
+ hidden>
 
-  <div class="govuk-grid-column-full">
+ <div class="govuk-grid-column-full">
 
-    <div class="filepath-alert">
+ <div class="filepath-alert">
 
-      <h2 class="govuk-heading-l filepath-alert__heading">
-        12 long file paths found
-      </h2>
+  <h2
+   id="filepath-alert-heading"
+   class="govuk-heading-l filepath-alert__heading"
+   aria-live="polite">
 
-      <!--<p class="govuk-body filepath-alert__body">
-        These filepaths cannot be uploaded until they are shortened.
-      </p>-->
+   12 long file paths found
 
-      <button
-        id="copy-filepaths-button"
-        class="govuk-button govuk-button--secondary govuk-!-margin-top-4 govuk-!-margin-bottom-0"
-        data-module="govuk-button"
-        type="button">
-        Copy results
-      </button>
+  </h2>
 
-      <p
-        id="copy-confirmation"
-        class="govuk-body filepath-alert__body govuk-!-margin-top-2"
-        role="status"
-        aria-live="polite">
-      </p>
+  <div id="results-actions">
 
-    </div>
+   <button
+    id="copy-filepaths-button"
+    class="govuk-button govuk-button--secondary govuk-!-margin-top-4 govuk-!-margin-bottom-0"
+    data-module="govuk-button"
+    type="button">
 
+    Copy results
 
-    <div class="file-path-table">
+   </button>
 
-      <table class="govuk-table file-path-table__table">
+   <p
+    id="copy-confirmation"
+    class="govuk-body filepath-alert__body govuk-!-margin-top-2"
+    role="status"
+    aria-live="polite">
+   </p>
 
-        <thead class="govuk-table__head">
+  </div>
 
-          <tr class="govuk-table__row">
+ </div>
 
-            <th
-              scope="col"
-              class="govuk-table__header"
-              style="width: 3rem;">
-              No.
-            </th>
+<div class="file-path-table">
 
-            <th
-              scope="col"
-              class="govuk-table__header">
-              Long file path
-            </th>
+  <table class="govuk-table file-path-table__table">
 
-            <th
-              scope="col"
-              class="govuk-table__header file-path-table__beware">
-              Further issues
-            </th>
+    <thead class="govuk-table__head">
+      <tr class="govuk-table__row">
 
-          </tr>
+        <th scope="col" class="govuk-table__header">
+          File paths
+        </th>
 
-        </thead>
+      </tr>
+    </thead>
 
-        <tbody class="govuk-table__body">
+    <tbody class="govuk-table__body">
 
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">1</td>
-            <td class="govuk-table__cell file-path-table__path">
-              <code>document dump/my folder/AOI files/project documents/compuservefolder/archive/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Consultation/</code>
-            </td>
-            <td class="govuk-table__cell file-path-table__beware"><strong class="govuk-tag govuk-tag--orange">
-          <small>Hidden files</small>
-        </strong>
-      </td>
-          </tr>
+      <tr class="govuk-table__row">
+        <td class="govuk-table__cell file-path-table__path">
+          <code>document dump/my folder/AOI files/project documents/compuservefolder/archive/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Consultation/</code>
+        </td>
+      </tr>
 
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">2</td>
-            <td class="govuk-table__cell file-path-table__path">
-              <code>document dump/my folder/AOI files/project documents/researchfolder/working files/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Research/</code>
-            </td>
-            <td class="govuk-table__cell file-path-table__beware"><strong class="govuk-tag govuk-tag--orange">
-          <small>Hidden files</small>
-        </strong></td>
-          </tr>
+      <tr class="govuk-table__row">
+        <td class="govuk-table__cell file-path-table__path">
+          <code>document dump/my folder/AOI files/project documents/researchfolder/working files/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Research/</code>
+        </td>
+      </tr>
 
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">3</td>
-            <td class="govuk-table__cell file-path-table__path">
-              <code>document dump/my folder/AOI files/anotherfiles/transferfolder/digital-records/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Metadata/Transfer-metadata.xlsx</code>
-            </td>
-            <td class="govuk-table__cell file-path-table__beware"></td>
-          </tr>
+      <tr class="govuk-table__row">
+        <td class="govuk-table__cell file-path-table__path">
+          <code>document dump/my folder/AOI files/anotherfiles/transferfolder/digital-records/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Metadata/Transfer-metadata.xlsx</code>
+        </td>
+      </tr>
 
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">4</td>
-            <td class="govuk-table__cell file-path-table__path">
-              <code>document dump/my folder/AOI files/anotherfiles/archivefolder/previous versions/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Consultation/Draft-report.pdf</code>
-            </td>
-            <td class="govuk-table__cell file-path-table__beware"></td>
-          </tr>
+      <tr class="govuk-table__row">
+        <td class="govuk-table__cell file-path-table__path">
+          <code>document dump/my folder/AOI files/anotherfiles/archivefolder/previous versions/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Consultation/Draft-report.pdf</code>
+        </td>
+      </tr>
 
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">5</td>
-            <td class="govuk-table__cell file-path-table__path">
-              <code>document dump/my folder/AOI files/project files/administration/meeting documents/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Meetings/Agenda.docx</code>
-            </td>
-            <td class="govuk-table__cell file-path-table__beware"></td>
-          </tr>
+      <tr class="govuk-table__row">
+        <td class="govuk-table__cell file-path-table__path">
+          <code>document dump/my folder/AOI files/project files/administration/meeting documents/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Meetings/Agenda.docx</code>
+        </td>
+      </tr>
 
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">6</td>
-            <td class="govuk-table__cell file-path-table__path">
-              <code>document dump/my folder/AOI files/project files/research/user testing/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Research/Session-recording.mp4</code>
-            </td>
-            <td class="govuk-table__cell file-path-table__beware"></td>
-          </tr>
+      <tr class="govuk-table__row">
+        <td class="govuk-table__cell file-path-table__path">
+          <code>document dump/my folder/AOI files/project files/research/user testing/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Research/Session-recording.mp4</code>
+        </td>
+      </tr>
 
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">7</td>
-            <td class="govuk-table__cell file-path-table__path">
-              <code>document dump/my folder/AOI files/transfers/current transfer/supporting documents/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Evidence/Supporting-evidence.pdf</code>
-            </td>
-            <td class="govuk-table__cell file-path-table__beware"></td>
-          </tr>
+      <tr class="govuk-table__row">
+        <td class="govuk-table__cell file-path-table__path">
+          <code>document dump/my folder/AOI files/transfers/current transfer/supporting documents/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Evidence/Supporting-evidence.pdf</code>
+        </td>
+      </tr>
 
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">8</td>
-            <td class="govuk-table__cell file-path-table__path">
-              <code>document dump/my folder/AOI files/project documents/final reports/published versions/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Reports/Final-report.docx</code>
-            </td>
-            <td class="govuk-table__cell file-path-table__beware"></td>
-          </tr>
+      <tr class="govuk-table__row">
+        <td class="govuk-table__cell file-path-table__path">
+          <code>document dump/my folder/AOI files/project documents/final reports/published versions/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Reports/Final-report.docx</code>
+        </td>
+      </tr>
 
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">9</td>
-            <td class="govuk-table__cell file-path-table__path">
-              <code>document dump/my folder/AOI files/project documents/data analysis/spreadsheets/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Analysis/Survey-results.xlsx</code>
-            </td>
-            <td class="govuk-table__cell file-path-table__beware"></td>
-          </tr>
+      <tr class="govuk-table__row">
+        <td class="govuk-table__cell file-path-table__path">
+          <code>document dump/my folder/AOI files/project documents/data analysis/spreadsheets/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Analysis/Survey-results.xlsx</code>
+        </td>
+      </tr>
 
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">10</td>
-            <td class="govuk-table__cell file-path-table__path">
-              <code>document dump/my folder/AOI files/anotherfiles/communications/correspondence/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Correspondence/Email-records.pdf</code>
-            </td>
-            <td class="govuk-table__cell file-path-table__beware"></td>
-          </tr>
+      <tr class="govuk-table__row">
+        <td class="govuk-table__cell file-path-table__path">
+          <code>document dump/my folder/AOI files/anotherfiles/communications/correspondence/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Correspondence/Email-records.pdf</code>
+        </td>
+      </tr>
 
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">11</td>
-            <td class="govuk-table__cell file-path-table__path">
-              <code>document dump/my folder/AOI files/archive documents/historical records/previous transfer/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Archive/Transfer-record.csv</code>
-            </td>
-            <td class="govuk-table__cell file-path-table__beware"></td>
-          </tr>
+      <tr class="govuk-table__row">
+        <td class="govuk-table__cell file-path-table__path">
+          <code>document dump/my folder/AOI files/archive documents/historical records/previous transfer/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Archive/Transfer-record.csv</code>
+        </td>
+      </tr>
 
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">12</td>
-            <td class="govuk-table__cell file-path-table__path">
-              <code>document dump/my folder/AOI files/project documents/governance/approval documents/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Approvals/Signed-approval.pdf</code>
-            </td>
-            <td class="govuk-table__cell file-path-table__beware"></td>
-          </tr>
+      <tr class="govuk-table__row">
+        <td class="govuk-table__cell file-path-table__path">
+          <code>document dump/my folder/AOI files/project documents/governance/approval documents/veryveryverylongfoldername/veryveryveryveryveryverylongfoldername/ImaginarySelectionPolicies/Approvals/Signed-approval.pdf</code>
+        </td>
+      </tr>
 
-        </tbody>
+    </tbody>
 
-      </table>
+  </table>
 
-    </div>
+</div>
 
-<h2 class="govuk-heading-s govuk-!-margin-top-6">
-        Further issues
-</h2>
-<p class="govuk-body-s">File paths marked 'Hidden files' contain folders that this tool cannot detect. This is because those folder names are too long. You may need to check these file paths separately before uploading.</p>
+<div id="file-path-folder-warning">
+
+ <h2 class="govuk-heading-s govuk-!-margin-top-6">
+  Check paths ending with a folder
+ </h2>
+
+ <p class="govuk-body-s">
+  If a file path ends with a folder rather than a file, there may be further folders that this tool cannot detect. These could trigger further file path errors.
+ </p>
+
+</div>
 
     <p class="govuk-body govuk-!-margin-top-9">
       <a href="#top" class="govuk-link back-to-top">
@@ -335,90 +302,251 @@ Check long file paths
 
 </div>
 
-
 <script>
-  document.addEventListener('DOMContentLoaded', function () {
 
-    const checkButton = document.getElementById('check-files-button');
-    const results = document.getElementById('results-table');
-    const copyButton = document.getElementById('copy-filepaths-button');
-    const copyConfirmation = document.getElementById('copy-confirmation');
+document.addEventListener('DOMContentLoaded', function () {
+
+ const checkButton = document.getElementById('check-files-button');
+
+ const results = document.getElementById('results-table');
+
+ const copyButton = document.getElementById('copy-filepaths-button');
+
+ const copyConfirmation = document.getElementById('copy-confirmation');
+
+ const alertHeading = document.getElementById('filepath-alert-heading');
+
+ const resultsActions = document.getElementById('results-actions');
+
+ const filePathTable = document.querySelector('.file-path-table');
+
+ const folderWarning = document.getElementById('file-path-folder-warning');
+
+
+ /*
+  * Smoothly scroll to an element over a set duration.
+  */
+
+ function slowScrollTo(element, duration) {
+
+  const startPosition = window.scrollY;
+
+  const targetPosition =
+   element.getBoundingClientRect().top + window.scrollY;
+
+  const distance = targetPosition - startPosition;
+
+  let startTime = null;
+
+
+  function animation(currentTime) {
+
+   if (startTime === null) {
+    startTime = currentTime;
+   }
+
+   const elapsed = currentTime - startTime;
+
+   const progress = Math.min(elapsed / duration, 1);
+
+
+   /*
+    * Ease in and out so the movement starts and ends gently.
+    */
+
+   const ease =
+    progress < 0.5
+     ? 2 * progress * progress
+     : 1 - Math.pow(-2 * progress + 2, 2) / 2;
+
+
+   window.scrollTo(
+    0,
+    startPosition + (distance * ease)
+   );
+
+
+   if (progress < 1) {
+    requestAnimationFrame(animation);
+   }
+
+  }
+
+  requestAnimationFrame(animation);
+
+ }
+
+
+ /*
+  * ============================================================
+  * START: FAKE 10 SECOND FILE CHECK
+  *
+  * This section creates the 10 second "Checking your files..."
+  * state for the prototype.
+  *
+  * Remove/replace this section when real file checking is added.
+  * ============================================================
+  */
+
+ checkButton.addEventListener('click', function () {
+
+  /*
+   * Show the results area so the blue alert panel is visible.
+   */
+
+  results.hidden = false;
+
+
+  /*
+   * Change the alert to the checking state.
+   */
+
+  alertHeading.textContent = 'Checking your files...';
+
+
+  /*
+   * Hide the results and copy button while checking.
+   */
+
+  resultsActions.hidden = true;
+
+  filePathTable.hidden = true;
+
+  folderWarning.hidden = true;
+
+
+  /*
+   * Disable the Check your files button while checking
+   * to prevent the user starting another timer.
+   */
+
+  checkButton.disabled = true;
+
+
+  /*
+   * Scroll down to the checking message.
+   */
+
+  slowScrollTo(results, 1500);
+
+
+  /*
+   * Wait 10 seconds.
+   *
+   * 10000 milliseconds = 10 seconds.
+   */
+
+  setTimeout(function () {
+
+
+   /*
+    * File check complete.
+    * Change the alert to show the result.
+    */
+
+   alertHeading.textContent = '12 long file paths found';
+
+
+   /*
+    * Show the results and copy button.
+    */
+
+   resultsActions.hidden = false;
+
+   filePathTable.hidden = false;
+
+   folderWarning.hidden = false;
+
+
+   /*
+    * Re-enable the check button.
+    */
+
+   checkButton.disabled = false;
+
+
+  }, 5000);
+
+ });
+
+ /*
+  * ============================================================
+  * END: FAKE 10 SECOND FILE CHECK
+  * ============================================================
+  */
+
+
+ /*
+  * Copy table as CSV
+  */
+
+ copyButton.addEventListener('click', async function () {
+
+  const table = document.querySelector('.file-path-table__table');
+
+  const rows = table.querySelectorAll('tr');
+
+  const csv = Array.from(rows).map(function (row) {
+
+   const cells = row.querySelectorAll('th, td');
+
+   return Array.from(cells).map(function (cell) {
 
     /*
-     * Show results
+     * Remove leading/trailing whitespace and escape
+     * quotation marks so the value is CSV-safe.
      */
-    checkButton.addEventListener('click', function () {
 
-      results.hidden = false;
+    const value = cell.innerText
+     .trim()
+     .replace(/"/g, '""');
 
-      results.scrollIntoView({
-        behavior: 'smooth',
-        block: 'start'
-      });
+    return '"' + value + '"';
 
-    });
+   }).join(',');
 
-
-    /*
-     * Copy table as CSV
-     */
-    copyButton.addEventListener('click', async function () {
-
-      const table = document.querySelector('.file-path-table__table');
-      const rows = table.querySelectorAll('tr');
-
-      const csv = Array.from(rows).map(function (row) {
-
-        const cells = row.querySelectorAll('th, td');
-
-        return Array.from(cells).map(function (cell) {
-
-          /*
-           * Remove leading/trailing whitespace and escape
-           * quotation marks so the value is CSV-safe.
-           */
-          const value = cell.innerText
-            .trim()
-            .replace(/"/g, '""');
-
-          return '"' + value + '"';
-
-        }).join(',');
-
-      }).join('\n');
+  }).join('\n');
 
 
-      try {
+  try {
 
-        await navigator.clipboard.writeText(csv);
+   await navigator.clipboard.writeText(csv);
 
-        /*
-         * Give visual and screen-reader confirmation.
-         */
-        copyButton.textContent = 'Copied';
-        copyConfirmation.textContent =
-          'Results copied into clipboard. You can now paste it into a spreadsheet.';
 
-        /*
-         * Reset the button after 5 seconds.
-         */
-        setTimeout(function () {
+   /*
+    * Give visual and screen-reader confirmation.
+    */
 
-          copyButton.textContent = 'Copy';
-          copyConfirmation.textContent = '';
+   copyButton.textContent = 'Copied';
 
-        }, 5000);
+   copyConfirmation.textContent =
+    'Results copied into clipboard. You can now paste it into a spreadsheet.';
 
-      } catch (error) {
 
-        copyConfirmation.textContent =
-          'Could not copy results. Please try again.';
+   /*
+    * Reset the button after 5 seconds.
+    */
 
-      }
+   setTimeout(function () {
 
-    });
+    copyButton.textContent = 'Copy results';
 
-  });
+    copyConfirmation.textContent = '';
+
+   }, 5000);
+
+
+  } catch (error) {
+
+   copyConfirmation.textContent =
+    'Could not copy results. Please try again.';
+
+  }
+
+ });
+
+});
+
 </script>
 
 {% endblock %}
