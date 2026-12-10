@@ -4,7 +4,7 @@
 {{ super() }}
 <style>
   
-  .govuk-responsive-image {
+  .screenshots {
   max-width: 100%;
   height: auto;
 }
@@ -24,10 +24,10 @@ Guidance for TDR Connector for SharePoint
   <div class="govuk-grid-column-two-thirds">
 
   <h1 class="govuk-heading-l">Guidance for TDR Connector for SharePoint</h1>
-  <!-- Paste this fragment into your existing GOV.UK Frontend page. The #set-up link targets the administrator section elsewhere on that page. -->
+ 
 <h2 class="govuk-heading-s">
  For Microsoft 365 administrators:
- <a href="#set-up">
+ <a href="#MS365">
   set up the SharePoint connector
  </a>
 </h2>
@@ -217,7 +217,7 @@ Guidance for TDR Connector for SharePoint
  <h4 class="govuk-heading-s" id="step-1">
   Step 1: Navigate to the folders or files you want to transfer in your SharePoint library
  </h4>
- <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/332c04322124e394d3611d14106f3137-sp-site-navigation-v1.png" class="govuk-responsive-image screenshots" alt="SharePoint site navigation page">
+ <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/332c04322124e394d3611d14106f3137-sp-site-navigation-v1.png" class="  screenshots" alt="SharePoint site navigation page">
  <p class="govuk-body">
   Open your SharePoint library and navigate to the files or folders you want to transfer.
  </p>
@@ -229,10 +229,9 @@ Guidance for TDR Connector for SharePoint
  <p class="govuk-body">
   Select the button next to each file or folder you want to transfer. A check mark shows that an item is selected.
  </p>
-  <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/504534aefedd3db847e5a9a2f937b241-sp-selection-v1.png" class="govuk-responsive-image screenshots" alt="SharePoint site navigation page">
+  <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/504534aefedd3db847e5a9a2f937b241-sp-selection-v1.png" class="  screenshots" alt="SharePoint site documents page">
  <p class="govuk-body">
-  You can select multiple files and folders at the same level. However, opening a folder to select files inside it clears any previous selections.
- </p>
+You can select multiple files and folders at the same level. However, if you open a folder to select files inside it, any previous selections will be cleared. </p>
  <p class="govuk-body">
   If the records you need are spread across different folders:
  </p>
@@ -244,8 +243,7 @@ Guidance for TDR Connector for SharePoint
    Continue to
    <strong>
     Upload to TDR
-   </strong>
-   .
+   </strong>.
   </li>
   <li>
    Inside the connector, navigate to and remove records you do not want to transfer.
@@ -267,10 +265,22 @@ Guidance for TDR Connector for SharePoint
   </strong>
   menu to find it.
  </p>
-  <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/b39cb1f0d6f9cdfb5c96bca29b9702a1-tdr-connector-action-v1.png" class="govuk-responsive-image screenshots" alt="SharePoint site navigation page">
+  <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/b39cb1f0d6f9cdfb5c96bca29b9702a1-tdr-connector-action-v1.png" class="  screenshots" alt="SharePoint site decuments page selected items">
  <p class="govuk-body">
-  The TDR Connector for SharePoint application opens. Your selected records are retained but have not yet been uploaded.
+  The <strong>TDR Connector for SharePoint</strong> application opens.
  </p>
+<p class="govuk-body">
+
+ <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/8af87bca11350d0f4b262dd5840a7fac-sign-in-to-tdr-v1.png" class="screenshots" alt="SharePoint TDR site sign in page">
+
+  <p class="govuk-body">
+ Your selected records are retained, and not yet uploaded. 
+</p>
+ <p class="govuk-body">
+Next, <strong>TDR Connector for SharePoint</strong> will need to sign into TDR. 
+</p>
+
+
  <p class="govuk-body">
   Select
   <strong>
@@ -281,9 +291,12 @@ Guidance for TDR Connector for SharePoint
 </section>
 <section aria-labelledby="step-4" class="guide-section level-4">
  <h4 class="govuk-heading-s" id="step-4">
-  Step 4: Sign in to Transfer Digital Records
+  Step 4: Sign in to your account
  </h4>
- <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/c28cab7148c232babbfce1e37e0de7fe-tdr-password-v1.png" class="govuk-responsive-image screenshots" alt="SharePoint site navigation page">
+<p class="govuk-body">
+ You should be transferred to the Transfer Digital Records login page: 
+</p>
+ <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/c28cab7148c232babbfce1e37e0de7fe-tdr-password-v1.png" class=" screenshots" alt="TDR login page">
  <p class="govuk-body">
   On the TDR sign-in page, enter the credentials you use for
   <a href="https://tdr.nationalarchives.gov.uk/">
@@ -291,20 +304,15 @@ Guidance for TDR Connector for SharePoint
   </a>
   and follow the authentication instructions.
  </p>
-  <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/06223dbf2644457b16fa32b044090cb0-tdr-otp-v1.png" class="govuk-responsive-image screenshots" alt="SharePoint site navigation page">
+  <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/06223dbf2644457b16fa32b044090cb0-tdr-otp-v1.png" class="  screenshots" alt="TDR OTP auth page">
  <p class="govuk-body">
-  After entering your authenticator passcode and selecting
-  <strong>
-   Continue
-  </strong>
-  , you return to the connector&rsquo;s
-  <strong>
+  After entering your authenticator passcode and selecting <strong>Continue</strong>, you return to the connector&rsquo;s <strong>
    Selected Files
   </strong>
   view.
  </p>
 
-  <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/9b3e19a51fc372ec4f79ea19bda91f8f-connector-selected-files-view-v1.png" class="govuk-responsive-image screenshots" alt="SharePoint site navigation page">
+  <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/9b3e19a51fc372ec4f79ea19bda91f8f-connector-selected-files-view-v1.png" class="  screenshots" alt="SharePoint selectd files view">
  <p class="govuk-body">
   You can navigate through folders and remove files you do not want to upload.
  </p>
@@ -320,18 +328,11 @@ Guidance for TDR Connector for SharePoint
   Step 5: Upload your records
  </h4>
  <p class="govuk-body">
-  Select
-  <strong>
-   Start Upload
-  </strong>
-  at the bottom of the screen. The connector opens its
-  <strong>
-   Upload
-  </strong>
+  Select <strong>Start Upload</strong> at the bottom of the screen. The connector opens its <strong>Upload</strong>
   view.
  </p>
 
- <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/5d7a8e2fbffe7641b611aeb176f54fa1-connector-upload-view-v1.png" class="govuk-responsive-image screenshots" alt="SharePoint site navigation page">
+ <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/5d7a8e2fbffe7641b611aeb176f54fa1-connector-upload-view-v1.png" class="  screenshots" alt="SharePoint site upload view">
 
  <p class="govuk-body">
   A consignment is created in TDR with a unique reference number, and a copy of your selected files and their metadata begins uploading. See
@@ -360,16 +361,12 @@ Guidance for TDR Connector for SharePoint
   Step 6: Follow the instructions in the email
  </h4>
  <p class="govuk-body">
-  If the upload was
-  <strong>
-   successful
-  </strong>, the email invites you to complete your transfer in TDR as usual.
+  If the upload was<strong>
+   successful</strong>, the email invites you to complete your transfer in TDR as usual.
  </p>
  <p class="govuk-body">
-  If the upload was
-  <strong>
-   unsuccessful
-  </strong>, the email explains what to do next.
+  If the upload was <strong>
+   unsuccessful</strong>, the email explains what to do next.
  </p>
 </section>
 <section aria-labelledby="step-7" class="guide-section level-4">
@@ -379,12 +376,8 @@ Guidance for TDR Connector for SharePoint
  <p class="govuk-body">
   Your records are now in TDR. You do not need to use the connector again unless you want to start a new transfer.
  </p>
- <p class="govuk-body">
-  If you have an issue with your transfer, contact your TDR support team and include your consignment reference number. You can find it in
-  <strong>
-   View transfers
-  </strong>
-  in TDR.
+ <p class="govuk-inset-text">
+  If you have any issues with you transfer, email <a href="mailto:tdr@nationalarchives.gov.uk">tdr@nationalarchives.gov.uk</a> with your consignment reference number. This can always be found in the <strong>View transfers</strong> section of Transfer Digital Records.
  </p>
 </section>
 <section aria-labelledby="sharepoint-metadata-handling" class="guide-section level-3">
@@ -400,65 +393,20 @@ Guidance for TDR Connector for SharePoint
   When you select records, the connector retrieves metadata from SharePoint. This provides information The National Archives needs about each record:
  </p>
  <ul class="govuk-list govuk-list--bullet">
-  <li>
-   <code>
-    FileLeafRef
-   </code>
-   maps to
-   <code>
-    file_name
-   </code>
-   .
+  <li><code>FileLeafRef</code> maps to <code>file_name</code>.
+  </li>
+  <li><code>Modified</code> maps to <code>date_last_modified</code>.
+  </li>
+  <li><code>Length</code> maps to <code>file_size</code>.
   </li>
   <li>
-   <code>
-    Modified
-   </code>
-   maps to
-   <code>
-    date_last_modified
-   </code>
-   .
+   <code>FileRef</code> partially maps to <code>file_path</code>.
   </li>
   <li>
-   <code>
-    Length
-   </code>
-   maps to
-   <code>
-    file_size
-   </code>
-   .
+   <code>SiteName</code> partially maps to <code>file_path</code> (the site display name).
   </li>
   <li>
-   <code>
-    FileRef
-   </code>
-   partially maps to
-   <code>
-    file_path
-   </code>
-   .
-  </li>
-  <li>
-   <code>
-    SiteName
-   </code>
-   partially maps to
-   <code>
-    file_path
-   </code>
-   (the site display name).
-  </li>
-  <li>
-   <code>
-    LibraryName
-   </code>
-   partially maps to
-   <code>
-    file_path
-   </code>
-   (the library display name).
+   <code>LibraryName</code> partially maps to <code>file_path</code> (the library display name).
   </li>
  </ul>
 </section>
@@ -509,24 +457,10 @@ Guidance for TDR Connector for SharePoint
   How SharePoint file paths are transferred to TDR
  </h4>
  <p class="govuk-body">
-  To meet The National Archives&rsquo; archival requirements, the connector maps three SharePoint metadata fields into the TDR
-  <code>
-   file_path
-  </code>
-  property:
-  <code>
-   FileRef
-  </code>,
-  <code>
-   SiteName
-  </code>
-  and
-  <code>
-   LibraryName
-  </code>.
+  To meet The National Archives&rsquo; archival requirements, the connector maps three SharePoint metadata fields into the TDR <code>file_path</code> property: <code>FileRef</code>, <code>SiteName</code> and<code> LibraryName</code>.
  </p>
 
- <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/2ff665b57df95b0bcae3d050a556f1b0-sp-display-names-v1.png" class="govuk-responsive-image screenshots" alt="SharePoint site navigation page">
+ <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/2ff665b57df95b0bcae3d050a556f1b0-sp-display-names-v1.png" class="  screenshots" alt="Anatomy of a sharepoint URL">
  <p class="govuk-body">
   For example:
  </p>
@@ -588,23 +522,14 @@ Guidance for TDR Connector for SharePoint
   </code>
  </p>
  <p class="govuk-body">
-  By default, the resulting arrangement on Discovery is:
- </p>
+By default, the SharePoint <code>LibraryName</code> value will form part of the arrangement when the records are published on Discovery: </p>
  <p class="govuk-body">
   <code>
    {series} &gt; TkTest &gt; TK Test Library &gt; testFolder
   </code>
  </p>
- <div class="govuk-inset-text">
-  The
-  <code>
-   sites
-  </code>
-  segment and the SharePoint site URL name (
-  <code>
-   Retail
-  </code>
-  ) are not included in the TDR file path.
+ <div class="govuk-body">
+  <strong>Note:</strong> The <code>sites</code> segment and the SharePoint site URL name (<code>Retail</code>) are not included in the TDR file path.
  </div>
 </section>
 <section aria-labelledby="removing-the-sharepoint-site-name" class="guide-section level-4">
@@ -616,14 +541,10 @@ Guidance for TDR Connector for SharePoint
   <code>
    SiteName
   </code>
-  can be ignored at transferring-body level.
+  can be ignored at transferring body level.
  </p>
  <p class="govuk-body">
-  If you do not want the SharePoint site name to form part of the arrangement on Discovery,
-  <strong>
-   tell your Transfer Adviser before making your first transfer
-  </strong>
-  .
+  If you do not want the SharePoint site name to form part of the arrangement on Discovery, <strong>tell your Transfer Adviser before making your first transfer</strong>.
  </p>
  <p class="govuk-body">
   After your request is received:
@@ -633,11 +554,7 @@ Guidance for TDR Connector for SharePoint
    The transfer archivist requests that the override be applied to TDR.
   </li>
   <li>
-   TDR is configured to ignore
-   <code>
-    SiteName
-   </code>
-   .
+   TDR is configured to ignore <code>SiteName</code>.
   </li>
   <li>
    The transfer archivist confirms the override is in place.
@@ -664,7 +581,7 @@ Guidance for TDR Connector for SharePoint
 
  <h2 class="govuk-heading-m" id="MS365">For Microsoft 365 administrators</h2>
 
- <h3 class="govuk-heading-s" id="#set-up">Set up the SharePoint connector</h3>
+ <h3 class="govuk-heading-s" id="set-up">Set up the SharePoint connector</h3>
 
 <ul class="govuk-list govuk-list--bullet">
 
@@ -767,7 +684,7 @@ Guidance for TDR Connector for SharePoint
   <ol class="govuk-list govuk-list--number">
     <li>Go to <strong>Site Contents</strong> &gt; <strong>New</strong> &gt; <strong>Page</strong>.</li>
     <li>In the template gallery, under <strong>Full-page apps</strong>, select <strong>TDR Connector for SharePoint</strong>.</li>
-    <li>Select <strong>Use this template</strong>.</li>
+    <li>In the create page from template view, select <strong>Use this template</strong>.</li>
     <li>Enter the page title <strong>TDRConnectorSharePoint</strong>.</li>
     <li>Save the page.</li>
   </ol>
