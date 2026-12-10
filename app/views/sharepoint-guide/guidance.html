@@ -1,0 +1,724 @@
+{% extends "layouts/main-tux-386.html" %}
+{% block head %}
+
+{{ super() }}
+<style>
+  
+  .screenshots {
+  max-width: 100%;
+  height: auto;
+}
+</style>
+
+
+{% endblock %}
+{% block pageTitle %}
+Guidance for TDR Connector for SharePoint
+{% endblock %}
+
+
+
+{% block content %}
+<div class="govuk-grid-row">
+
+  <div class="govuk-grid-column-two-thirds">
+
+  <h1 class="govuk-heading-l">Guidance for TDR Connector for SharePoint</h1>
+ 
+<h2 class="govuk-heading-s">
+ For Microsoft 365 administrators:
+ <a href="#MS365">
+  set up the SharePoint connector
+ </a>
+</h2>
+<nav aria-label="Contents" class="contents">
+ <h2 class="govuk-heading-m">
+  For people transferring records:
+ </h2>
+ <ul class="govuk-list govuk-list--bullet">
+  <li>
+   <a href="#transfer-records">
+    Transfer records from SharePoint
+   </a>
+   <ul class="govuk-list govuk-list--bullet">
+    <li>
+     <a href="#introduction">
+      Introduction
+     </a>
+    </li>
+    <li>
+     <a href="#before-you-start">
+      Before you start
+     </a>
+     <ul class="govuk-list govuk-list--bullet">
+      <li>
+       <a href="#excluding-sharepoint-site-name">
+        Excluding SharePoint site name on the public catalogue (Discovery)
+       </a>
+      </li>
+      <li>
+       <a href="#third-party-cookies">
+        Ensure third-party cookies are enabled in your web browser
+       </a>
+      </li>
+     </ul>
+    </li>
+    <li>
+     <a href="#start-your-transfer">
+      Start your transfer
+     </a>
+     <ul class="govuk-list govuk-list--bullet">
+      <li>
+       <a href="#step-1">
+        Step 1: Navigate to the folders or files you want to transfer in your SharePoint library
+       </a>
+      </li>
+      <li>
+       <a href="#step-2">
+        Step 2: Select the folders or files you want to transfer
+       </a>
+      </li>
+      <li>
+       <a href="#step-3">
+        Step 3: Select &lsquo;Upload to TDR&rsquo;
+       </a>
+      </li>
+      <li>
+       <a href="#step-4">
+        Step 4: Sign in to Transfer Digital Records
+       </a>
+      </li>
+      <li>
+       <a href="#step-5">
+        Step 5: Upload your records
+       </a>
+      </li>
+      <li>
+       <a href="#step-6">
+        Step 6: Follow the instructions in the email
+       </a>
+      </li>
+      <li>
+       <a href="#step-7">
+        Step 7: Continue your transfer as usual in TDR
+       </a>
+      </li>
+     </ul>
+    </li>
+    <li>
+     <a href="#sharepoint-metadata-handling">
+      SharePoint metadata handling
+     </a>
+     <ul class="govuk-list govuk-list--bullet">
+      <li>
+       <a href="#sharepoint-metadata">
+        SharePoint metadata
+       </a>
+      </li>
+      <li>
+       <a href="#file-integrity-check">
+        File integrity check
+       </a>
+      </li>
+      <li>
+       <a href="#metadata-added">
+        Metadata added by TDR Connector for SharePoint
+       </a>
+      </li>
+      <li>
+       <a href="#file-paths">
+        How SharePoint file paths are transferred to TDR
+       </a>
+      </li>
+      <li>
+       <a href="#removing-the-sharepoint-site-name">
+        Removing the SharePoint site name
+       </a>
+      </li>
+     </ul>
+    </li>
+   </ul>
+  </li>
+ </ul>
+</nav>
+<hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible"/>
+<section aria-labelledby="transfer-records" class="guide-section level-2">
+ <h2 class="govuk-heading-l" id="transfer-records">
+  Transfer records from SharePoint
+ </h2>
+</section>
+<section aria-labelledby="introduction" class="guide-section level-3">
+ <h3 class="govuk-heading-m" id="introduction">
+  Introduction
+ </h3>
+ <p class="govuk-body">
+  The
+  <strong>
+   TDR Connector for SharePoint
+  </strong>
+  copies files and their metadata from SharePoint into the
+  <strong>
+   Transfer Digital Records (TDR)
+  </strong>
+  service, so that records can be transferred to The National Archives.
+ </p>
+</section>
+<section aria-labelledby="before-you-start" class="guide-section level-3">
+ <h3 class="govuk-heading-m" id="before-you-start">
+  Before you start
+ </h3>
+ <p class="govuk-body">
+  You need a Transfer Digital Records account and the TDR Connector for SharePoint application installed on your SharePoint site.
+ </p>
+ <p class="govuk-body">
+  If you do not have a TDR account, find out
+  <a href="https://tdr.nationalarchives.gov.uk/help#registering-new-account">
+   how to register
+  </a>
+  . Contact your organisation&rsquo;s SharePoint administrator to install the connector.
+ </p>
+</section>
+<section aria-labelledby="excluding-sharepoint-site-name" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="excluding-sharepoint-site-name">
+  Excluding SharePoint site name on the public catalogue (Discovery)
+ </h4>
+ <p class="govuk-body">
+  By default, the connector uses the SharePoint site name as part of the file path when copying metadata. There may be circumstances where it is not appropriate to use the site name.
+ </p>
+ <p class="govuk-body">
+  If the site name should be excluded, tell your Transfer Adviser
+  <strong>
+   before your first transfer
+  </strong>
+  . See
+  <a href="#removing-the-sharepoint-site-name">
+   Removing the SharePoint site name
+  </a>
+  .
+ </p>
+</section>
+<section aria-labelledby="third-party-cookies" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="third-party-cookies">
+  Ensure third-party cookies are enabled in your web browser
+ </h4>
+ <p class="govuk-body">
+  Before starting your transfer, check that your web browser allows third-party cookies.
+ </p>
+ <p class="govuk-body">
+  The SharePoint connector uses a secure cookie to protect your transfer and ensure only you can copy the records you select into TDR. If your browser blocks third-party cookies, the connector may not work correctly.
+ </p>
+</section>
+<section aria-labelledby="start-your-transfer" class="guide-section level-3">
+ <h3 class="govuk-heading-m" id="start-your-transfer">
+  Start your transfer
+ </h3>
+</section>
+<section aria-labelledby="step-1" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="step-1">
+  Step 1: Navigate to the folders or files you want to transfer in your SharePoint library
+ </h4>
+ <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/332c04322124e394d3611d14106f3137-sp-site-navigation-v1.png" class="  screenshots" alt="SharePoint site navigation page">
+ <p class="govuk-body">
+  Open your SharePoint library and navigate to the files or folders you want to transfer.
+ </p>
+</section>
+<section aria-labelledby="step-2" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="step-2">
+  Step 2: Select the folders or files you want to transfer
+ </h4>
+ <p class="govuk-body">
+  Select the button next to each file or folder you want to transfer. A check mark shows that an item is selected.
+ </p>
+  <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/504534aefedd3db847e5a9a2f937b241-sp-selection-v1.png" class="  screenshots" alt="SharePoint site documents page">
+ <p class="govuk-body">
+You can select multiple files and folders at the same level. However, if you open a folder to select files inside it, any previous selections will be cleared. </p>
+ <p class="govuk-body">
+  If the records you need are spread across different folders:
+ </p>
+ <ul class="govuk-list govuk-list--bullet">
+  <li>
+   Select the folders containing the records, or a parent folder containing all of them.
+  </li>
+  <li>
+   Continue to
+   <strong>
+    Upload to TDR
+   </strong>.
+  </li>
+  <li>
+   Inside the connector, navigate to and remove records you do not want to transfer.
+  </li>
+ </ul>
+</section>
+<section aria-labelledby="step-3" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="step-3">
+  Step 3: Select &lsquo;Upload to TDR&rsquo;
+ </h4>
+ <p class="govuk-body">
+  On the actions menu bar that appears after you select at least one item, select
+  <strong>
+   Upload to TDR
+  </strong>
+  . You may need to open the
+  <strong>
+   &ctdot;
+  </strong>
+  menu to find it.
+ </p>
+  <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/b39cb1f0d6f9cdfb5c96bca29b9702a1-tdr-connector-action-v1.png" class="  screenshots" alt="SharePoint site decuments page selected items">
+ <p class="govuk-body">
+  The <strong>TDR Connector for SharePoint</strong> application opens.
+ </p>
+<p class="govuk-body">
+
+ <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/8af87bca11350d0f4b262dd5840a7fac-sign-in-to-tdr-v1.png" class="screenshots" alt="SharePoint TDR site sign in page">
+
+  <p class="govuk-body">
+ Your selected records are retained, and not yet uploaded. 
+</p>
+ <p class="govuk-body">
+Next, <strong>TDR Connector for SharePoint</strong> will need to sign into TDR. 
+</p>
+
+
+ <p class="govuk-body">
+  Select
+  <strong>
+   Sign in to Transfer Digital Records
+  </strong>
+  .
+ </p>
+</section>
+<section aria-labelledby="step-4" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="step-4">
+  Step 4: Sign in to your account
+ </h4>
+<p class="govuk-body">
+ You should be transferred to the Transfer Digital Records login page: 
+</p>
+ <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/c28cab7148c232babbfce1e37e0de7fe-tdr-password-v1.png" class=" screenshots" alt="TDR login page">
+ <p class="govuk-body">
+  On the TDR sign-in page, enter the credentials you use for
+  <a href="https://tdr.nationalarchives.gov.uk/">
+   Transfer Digital Records
+  </a>
+  and follow the authentication instructions.
+ </p>
+  <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/06223dbf2644457b16fa32b044090cb0-tdr-otp-v1.png" class="  screenshots" alt="TDR OTP auth page">
+ <p class="govuk-body">
+  After entering your authenticator passcode and selecting <strong>Continue</strong>, you return to the connector&rsquo;s <strong>
+   Selected Files
+  </strong>
+  view.
+ </p>
+
+  <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/9b3e19a51fc372ec4f79ea19bda91f8f-connector-selected-files-view-v1.png" class="  screenshots" alt="SharePoint selectd files view">
+ <p class="govuk-body">
+  You can navigate through folders and remove files you do not want to upload.
+ </p>
+ <div class="govuk-inset-text">
+  <strong>
+   Tip:
+  </strong>
+  Hover over a file or folder to reveal its delete icon. Select the icon to remove the item from your transfer.
+ </div>
+</section>
+<section aria-labelledby="step-5" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="step-5">
+  Step 5: Upload your records
+ </h4>
+ <p class="govuk-body">
+  Select <strong>Start Upload</strong> at the bottom of the screen. The connector opens its <strong>Upload</strong>
+  view.
+ </p>
+
+ <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/5d7a8e2fbffe7641b611aeb176f54fa1-connector-upload-view-v1.png" class="  screenshots" alt="SharePoint site upload view">
+
+ <p class="govuk-body">
+  A consignment is created in TDR with a unique reference number, and a copy of your selected files and their metadata begins uploading. See
+  <a href="#sharepoint-metadata-handling">
+   SharePoint metadata handling
+  </a>
+  for details of the metadata transferred.
+ </p>
+ <div class="govuk-warning-text">
+  <span aria-hidden="true" class="govuk-warning-text__icon">
+   !
+  </span>
+  <strong class="govuk-warning-text__text">
+   <span class="govuk-visually-hidden">
+    Warning
+   </span>
+   Do not close the browser window or navigate away until the on-screen instructions confirm the upload has completed.
+  </strong>
+ </div>
+ <p class="govuk-body">
+  When the upload finishes, you will receive a confirmation email.
+ </p>
+</section>
+<section aria-labelledby="step-6" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="step-6">
+  Step 6: Follow the instructions in the email
+ </h4>
+ <p class="govuk-body">
+  If the upload was<strong>
+   successful</strong>, the email invites you to complete your transfer in TDR as usual.
+ </p>
+ <p class="govuk-body">
+  If the upload was <strong>
+   unsuccessful</strong>, the email explains what to do next.
+ </p>
+</section>
+<section aria-labelledby="step-7" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="step-7">
+  Step 7: Continue your transfer as usual in TDR
+ </h4>
+ <p class="govuk-body">
+  Your records are now in TDR. You do not need to use the connector again unless you want to start a new transfer.
+ </p>
+ <p class="govuk-inset-text">
+  If you have any issues with you transfer, email <a href="mailto:tdr@nationalarchives.gov.uk">tdr@nationalarchives.gov.uk</a> with your consignment reference number. This can always be found in the <strong>View transfers</strong> section of Transfer Digital Records.
+ </p>
+</section>
+<section aria-labelledby="sharepoint-metadata-handling" class="guide-section level-3">
+ <h3 class="govuk-heading-m" id="sharepoint-metadata-handling">
+  SharePoint metadata handling
+ </h3>
+</section>
+<section aria-labelledby="sharepoint-metadata" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="sharepoint-metadata">
+  SharePoint metadata
+ </h4>
+ <p class="govuk-body">
+  When you select records, the connector retrieves metadata from SharePoint. This provides information The National Archives needs about each record:
+ </p>
+ <ul class="govuk-list govuk-list--bullet">
+  <li><code>FileLeafRef</code> maps to <code>file_name</code>.
+  </li>
+  <li><code>Modified</code> maps to <code>date_last_modified</code>.
+  </li>
+  <li><code>Length</code> maps to <code>file_size</code>.
+  </li>
+  <li>
+   <code>FileRef</code> partially maps to <code>file_path</code>.
+  </li>
+  <li>
+   <code>SiteName</code> partially maps to <code>file_path</code> (the site display name).
+  </li>
+  <li>
+   <code>LibraryName</code> partially maps to <code>file_path</code> (the library display name).
+  </li>
+ </ul>
+</section>
+<section aria-labelledby="file-integrity-check" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="file-integrity-check">
+  File integrity check
+ </h4>
+ <p class="govuk-body">
+  The connector creates a
+  <strong>
+   SHA-256 checksum
+  </strong>
+  for each file. TDR uses it to check that the file was copied correctly and has not changed during transfer.
+ </p>
+</section>
+<section aria-labelledby="metadata-added" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="metadata-added">
+  Metadata added by TDR Connector for SharePoint
+ </h4>
+ <p class="govuk-body">
+  The connector adds metadata needed to support the transfer to TDR:
+ </p>
+ <ul class="govuk-list govuk-list--bullet">
+  <li>
+   <code>
+    matchId
+   </code>: generated UUID used to reconcile metadata JSON with the copied file object.
+  </li>
+  <li>
+   <code>
+    transferId
+   </code>: TDR consignment UUID provided by the TDR API endpoint.
+  </li>
+  <li>
+   <code>
+    source
+   </code>: identifies the system from which the transfer originated.
+  </li>
+  <li>
+   <code>
+    userId
+   </code>: TDR user account UUID.
+  </li>
+ </ul>
+</section>
+<section aria-labelledby="file-paths" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="file-paths">
+  How SharePoint file paths are transferred to TDR
+ </h4>
+ <p class="govuk-body">
+  To meet The National Archives&rsquo; archival requirements, the connector maps three SharePoint metadata fields into the TDR <code>file_path</code> property: <code>FileRef</code>, <code>SiteName</code> and<code> LibraryName</code>.
+ </p>
+
+ <img src="https://tdr.nationalarchives.gov.uk/assets/images/sharepoint-connector/2ff665b57df95b0bcae3d050a556f1b0-sp-display-names-v1.png" class="  screenshots" alt="Anatomy of a sharepoint URL">
+ <p class="govuk-body">
+  For example:
+ </p>
+ <div class="table-scroll">
+  <table class="govuk-table">
+   <caption class="govuk-table__caption govuk-table__caption--s">
+    Example SharePoint metadata
+   </caption>
+   <thead class="govuk-table__head">
+    <tr>
+     <th class="govuk-table__header" scope="col">
+      SharePoint metadata property
+     </th>
+     <th class="govuk-table__header" scope="col">
+      SharePoint metadata value
+     </th>
+    </tr>
+   </thead>
+   <tbody class="govuk-table__body">
+    <tr>
+     <th class="govuk-table__header" scope="row">
+      SiteName
+     </th>
+     <td class="govuk-table__cell">
+      TkTest
+     </td>
+    </tr>
+    <tr>
+     <th class="govuk-table__header" scope="row">
+      LibraryName
+     </th>
+     <td class="govuk-table__cell">
+      TK Test Library
+     </td>
+    </tr>
+    <tr>
+     <th class="govuk-table__header" scope="row">
+      FileRef
+     </th>
+     <td class="govuk-table__cell">
+      <code>
+       /sites/Retail/tkTestLibrary/testFolder/rnd_1000.jpg
+      </code>
+     </td>
+    </tr>
+   </tbody>
+  </table>
+ </div>
+ <p class="govuk-body">
+  This produces the following TDR
+  <code>
+   file_path
+  </code>
+  :
+ </p>
+ <p class="govuk-body">
+  <code>
+   /TkTest/TK Test Library/testFolder/rnd_1000.jpg
+  </code>
+ </p>
+ <p class="govuk-body">
+By default, the SharePoint <code>LibraryName</code> value will form part of the arrangement when the records are published on Discovery: </p>
+ <p class="govuk-body">
+  <code>
+   {series} &gt; TkTest &gt; TK Test Library &gt; testFolder
+  </code>
+ </p>
+ <div class="govuk-body">
+  <strong>Note:</strong> The <code>sites</code> segment and the SharePoint site URL name (<code>Retail</code>) are not included in the TDR file path.
+ </div>
+</section>
+<section aria-labelledby="removing-the-sharepoint-site-name" class="guide-section level-4">
+ <h4 class="govuk-heading-s" id="removing-the-sharepoint-site-name">
+  Removing the SharePoint site name
+ </h4>
+ <p class="govuk-body">
+  The
+  <code>
+   SiteName
+  </code>
+  can be ignored at transferring body level.
+ </p>
+ <p class="govuk-body">
+  If you do not want the SharePoint site name to form part of the arrangement on Discovery, <strong>tell your Transfer Adviser before making your first transfer</strong>.
+ </p>
+ <p class="govuk-body">
+  After your request is received:
+ </p>
+ <ol class="govuk-list govuk-list--number">
+  <li>
+   The transfer archivist requests that the override be applied to TDR.
+  </li>
+  <li>
+   TDR is configured to ignore <code>SiteName</code>.
+  </li>
+  <li>
+   The transfer archivist confirms the override is in place.
+  </li>
+  <li>
+   You can proceed with your transfer.
+  </li>
+ </ol>
+ <p class="govuk-body">
+  With the override, the example arrangement on Discovery becomes:
+ </p>
+ <p class="govuk-body">
+  <code>
+   {series} &gt; TK Test Library &gt; testFolder
+  </code>
+ </p>
+</section>
+
+
+<hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible">
+
+
+<!-- MS Admin instructions -->
+
+ <h2 class="govuk-heading-m" id="MS365">For Microsoft 365 administrators</h2>
+
+ <h3 class="govuk-heading-s" id="set-up">Set up the SharePoint connector</h3>
+
+<ul class="govuk-list govuk-list--bullet">
+
+
+    
+
+    <ul class="govuk-list govuk-list--bullet">
+
+      <li>
+        <a href="#about">About TDR Connector for SharePoint</a>
+      </li>
+
+      <li>
+        <a href="#before-installation">Before you start installation</a>
+      </li>
+
+      <li>
+        <a href="#site-installation">Site level installation</a>
+
+        <ul class="govuk-list govuk-list--bullet">
+
+          <li>
+            <a href="#check-installation">Check the installation</a>
+          </li>
+
+          <li>
+            <a href="#page-provisioning">Connector page provisioning</a>
+          </li>
+
+          <li>
+            <a href="#authorisation">Authorisation</a>
+          </li>
+
+          <li>
+            <a href="#admin-exclude-site">
+              If you need to exclude SharePoint site name on the public catalogue (Discovery)
+            </a>
+          </li>
+
+        </ul>
+      </li>
+
+    </ul>
+  </li>
+
+</ul>
+<hr class="govuk-section-break govuk-section-break--m govuk-section-break--visible">
+
+
+
+<section class="guide-section level-3" aria-labelledby="about">
+  <h3 class="govuk-heading-m" id="about">About TDR Connector for SharePoint</h3>
+
+  <p class="govuk-body">The TDR Connector for SharePoint copies files and their metadata from SharePoint into TDR, enabling records to be transferred to The National Archives.</p>
+
+  <p class="govuk-body">The connector:</p>
+
+  <ul class="govuk-list govuk-list--bullet">
+    <li>uses SharePoint REST APIs to retrieve content and metadata</li>
+    <li>integrates with the TDR service</li>
+    <li>copies selected SharePoint content to TDR</li>
+    <li>copies SharePoint metadata from selected content to TDR</li>
+  </ul>
+</section>
+
+<section class="guide-section level-3" aria-labelledby="before-installation">
+  <h3 class="govuk-heading-m" id="before-installation">Before you start installation</h3>
+
+  <p class="govuk-body">The connector application can be installed at:</p>
+
+  <ul class="govuk-list govuk-list--bullet">
+    <li>tenant level</li>
+    <li>site collection level</li>
+  </ul>
+</section>
+
+<section class="guide-section level-3" aria-labelledby="site-installation">
+  <h3 class="govuk-heading-m" id="site-installation">Site level installation</h3>
+
+  <ol class="govuk-list govuk-list--number">
+    <li>Navigate to the SharePoint site where you want to install the connector.</li>
+    <li>Open <strong>Settings</strong> &gt; <strong>Add an app</strong>.</li>
+    <li>On the SharePoint apps page, select <strong>From SharePoint Store</strong>.</li>
+    <li>Search for <strong>TDR Connector for SharePoint</strong>.</li>
+    <li>Install the app.</li>
+  </ol>
+</section>
+
+<section class="guide-section level-4" aria-labelledby="check-installation">
+  <h4 class="govuk-heading-s" id="check-installation">Check the installation</h4>
+
+  <p class="govuk-body">Return to <strong>Settings</strong> &gt; <strong>Add an app</strong>. The TDR Connector for SharePoint app should appear under <strong>Added apps</strong>.</p>
+</section>
+
+<section class="guide-section level-4" aria-labelledby="page-provisioning">
+  <h4 class="govuk-heading-s" id="page-provisioning">Connector page provisioning</h4>
+
+  <p class="govuk-body">Before using the connector, you must provision a dedicated SharePoint site page to host it. This is a one-time administrative configuration after installation on the target tenant or site.</p>
+
+  <ol class="govuk-list govuk-list--number">
+    <li>Go to <strong>Site Contents</strong> &gt; <strong>New</strong> &gt; <strong>Page</strong>.</li>
+    <li>In the template gallery, under <strong>Full-page apps</strong>, select <strong>TDR Connector for SharePoint</strong>.</li>
+    <li>In the create page from template view, select <strong>Use this template</strong>.</li>
+    <li>Enter the page title <strong>TDRConnectorSharePoint</strong>.</li>
+    <li>Save the page.</li>
+  </ol>
+
+  <p class="govuk-body">Once provisioned, navigate to a library and proceed with an upload.</p>
+
+  <div class="govuk-warning-text">
+    <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
+    <strong class="govuk-warning-text__text">
+      <span class="govuk-visually-hidden">Warning</span>
+      The page must be named <code>TDRConnectorSharePoint.aspx</code>. Without this page, users cannot start a records transfer.
+    </strong>
+  </div>
+</section>
+
+<section class="guide-section level-4" aria-labelledby="authorisation">
+  <h4 class="govuk-heading-s" id="authorisation">Authorisation</h4>
+
+  <p class="govuk-body">A user can copy records from SharePoint to TDR only if they have <strong>both</strong>:</p>
+
+  <ul class="govuk-list govuk-list--bullet">
+    <li>a SharePoint account with <strong>read</strong> access to the records being copied</li>
+    <li>a valid TDR account</li>
+  </ul>
+</section>
+
+<section class="guide-section level-4" aria-labelledby="admin-exclude-site">
+  <h4 class="govuk-heading-s" id="admin-exclude-site">If you need to exclude SharePoint site name on the public catalogue (Discovery)</h4>
+
+  <p class="govuk-body">By default, the connector includes the SharePoint site name as part of the file path metadata. There may be circumstances where this is not appropriate.</p>
+
+  <p class="govuk-body">If the site name should be excluded, inform your transfer archivist <strong>before the first transfer</strong>. See <a href="#removing-the-sharepoint-site-name">Removing the SharePoint site name</a> for the process.</p>
+</section>
+
+</div>
+
+{% endblock %}
